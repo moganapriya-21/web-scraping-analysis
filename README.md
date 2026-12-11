@@ -34,3 +34,6 @@ Python, Requests, BeautifulSoup, Pandas, Matplotlib, Seaborn, Google Colab
 
 ## Note
 Both sites are made for scraping practice, so scraping is permitted.
+
+## Info
+More charts are available in the `books/images` and `laptops/images` folders.
